@@ -1,0 +1,5 @@
+__pycache__/
+*.log
+*.tmp
+models--google--gemma-3-270m-it/blobs/
+models--google--gemma-3-270m-it/refs/

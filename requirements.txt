@@ -1,0 +1,9 @@
+Flask
+flask-cors
+python-dotenv
+langchain
+langchain-huggingface
+langchain_community
+torch==2.3.1+cpu
+transformers
+huggingface-hub
